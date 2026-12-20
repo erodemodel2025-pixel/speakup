@@ -1,0 +1,6 @@
+{
+  "name": "SpeakUp Interview Academy",
+  "description": "Practice English and realistic mock interviews for premier institutes with a formal AI interviewer, instant feedback reports, grammar fixing, daily quizzes, and teacher analytics.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
